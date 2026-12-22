@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<extension key="acr122nfc" type="module">
+  <file>acr122nfc</file>
+  <name>ACR122 NFC reader</name>
+  <description>AngularJS module that brings card scans from the Acr122Bridge Windows service into CiviCRM.</description>
+  <license>AGPL-3.0</license>
+  <maintainer>
+    <author>Your name</author>
+    <email>you@example.org</email>
+  </maintainer>
+  <releaseDate>2026-12-22</releaseDate>
+  <version>1.0.0</version>
+  <develStage>beta</develStage>
+  <compatibility>
+    <ver>6.0</ver>
+  </compatibility>
+  <mixins>
+    <mixin>ang-php@1.0.0</mixin>
+  </mixins>
+</extension>
