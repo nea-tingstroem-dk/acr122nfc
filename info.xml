@@ -5,8 +5,8 @@
   <description>AngularJS module that brings card scans from the Acr122Bridge Windows service into CiviCRM.</description>
   <license>AGPL-3.0</license>
   <maintainer>
-    <author>Your name</author>
-    <email>you@example.org</email>
+    <author>NEA Software v. Niels Erik Andersen</author>
+    <email>nea@tingstroem.dk</email>
   </maintainer>
   <releaseDate>2026-12-22</releaseDate>
   <version>1.0.0</version>
